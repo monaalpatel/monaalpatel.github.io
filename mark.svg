@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 220 220" width="256" height="256" role="img" aria-label="Caliper — Precision Design, Backend, and Security">
+  <defs>
+    <!-- Matte anodized dark graphite aluminum -->
+    <linearGradient id="tile-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222732"/>
+      <stop offset="52%" stop-color="#141820"/>
+      <stop offset="100%" stop-color="#0C0F14"/>
+    </linearGradient>
+    <!-- Soft seamless top-left studio lighting -->
+    <radialGradient id="studio-light" cx="28%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Continuous brushed aluminum gradient (single CNC-milled billet feel) -->
+    <linearGradient id="metal" gradientUnits="userSpaceOnUse" x1="0" y1="62" x2="0" y2="198">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E6EBF1"/>
+      <stop offset="100%" stop-color="#BFC8D6"/>
+    </linearGradient>
+    <!-- Sliding carriage slight tonal shift for machined assembly depth -->
+    <linearGradient id="carriage" gradientUnits="userSpaceOnUse" x1="0" y1="62" x2="0" y2="198">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#D7DFE9"/>
+      <stop offset="100%" stop-color="#AEB8C8"/>
+    </linearGradient>
+    <!-- Hairline machined bevel on outer squircle -->
+    <linearGradient id="bevel-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <!-- Single anodized sky-blue calibration pin -->
+    <radialGradient id="pin" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="58%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer squircle tile (~8% transparent margin on all sides) -->
+  <rect x="20" y="20" width="216" height="216" rx="50" fill="url(#tile-bg)"/>
+  <rect x="20" y="20" width="216" height="216" rx="50" fill="url(#studio-light)"/>
+  <rect x="21" y="21" width="214" height="214" rx="49" fill="none" stroke="url(#bevel-rim)" stroke-width="2"/>
+
+  <!-- Emblem optically centered vertically -->
+  <g transform="translate(0, -3)">
+    <!-- DESIGN: Fixed caliper beam + left chamfered jaw (one seamless milled piece) -->
+    <path fill="url(#metal)" d="
+      M 59 68
+      H 197
+      A 7 7 0 0 1 204 75
+      V 93
+      A 7 7 0 0 1 197 100
+      H 86
+      V 146
+      L 124 180
+      V 201
+      L 72 162
+      A 10 10 0 0 1 68 154
+      V 100
+      H 59
+      A 7 7 0 0 1 52 93
+      V 75
+      A 7 7 0 0 1 59 68
+      Z
+    "/>
+
+    <!-- DESIGN: 3 precision vernier graduation ticks recessed on the measuring edge -->
+    <g fill="#141820" fill-opacity="0.72">
+      <rect x="98" y="84" width="3.5" height="16" rx="1.75"/>
+      <rect x="112" y="80" width="3.5" height="20" rx="1.75"/>
+      <rect x="126" y="84" width="3.5" height="16" rx="1.75"/>
+    </g>
+
+    <!-- RIGHT JAW + SLIDING CARRIAGE: crisp machined sleeve hugging the beam -->
+    <path fill="url(#carriage)" d="
+      M 157 65
+      H 184
+      A 7 7 0 0 1 191 72
+      V 154
+      A 10 10 0 0 1 187 162
+      L 132 201
+      V 180
+      L 170 146
+      V 100
+      H 157
+      Z
+    "/>
+
+    <!-- Machined seam separating fixed beam and sliding carriage -->
+    <rect x="155" y="68" width="2" height="32" fill="#0F131A" fill-opacity="0.50"/>
+
+    <!-- BACKEND + SECURITY CORE: isometric modular stack nestled inside the shield cavity -->
+    <g>
+      <!-- Logic / API plane -->
+      <polygon points="128,116 153,128 128,140 103,128" fill="#F1F5F9"/>
+      <!-- Data / Vault plane -->
+      <path d="M 103 139 L 128 151 L 153 139 L 153 146 L 128 158 L 103 146 Z" fill="#94A3B8"/>
+      <!-- Verified security core plane (aligned width 103..153) -->
+      <path d="M 103 154 L 128 166 L 153 154 L 153 161 L 128 173 L 103 161 Z" fill="#38BDF8"/>
+    </g>
+
+    <!-- Single anodized sky-blue locking thumbscrew on the sliding carriage -->
+    <circle cx="174" cy="84" r="9.5" fill="#0E1218" fill-opacity="0.45"/>
+    <circle cx="174" cy="84" r="7.2" fill="url(#pin)"/>
+    <circle cx="171.8" cy="81.8" r="2" fill="#FFFFFF" fill-opacity="0.62"/>
+  </g>
+</svg>
